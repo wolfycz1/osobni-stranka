@@ -83,6 +83,14 @@ nav ul {
   gap: 0.5rem;
 }
 
+nav a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+  min-width: 2.75rem;
+  padding: 0.25rem 0.5rem;
+}
+
 .card {
   background-color: var(--surface-alpha);
   backdrop-filter: blur(0.5rem);
