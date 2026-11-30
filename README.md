@@ -2,6 +2,8 @@
 
 Responzivní a přístupná osobní webová stránka vytvořená v HTML a CSS podle standardu WCAG 2.2 AA.
 
+**Nasazená verze:** https://wolfycz1.github.io/osobni-stranka/
+
 ## Media rules
 
 | Pravidlo | Co se mění a proč |
