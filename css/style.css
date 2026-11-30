@@ -56,8 +56,8 @@ nav ul {
   padding: 0;
   margin: 1rem 0 0;
   display: flex;
-  flex-wrap: wrap;
-  gap: 0.75rem 1.25rem;
+  flex-direction: column;
+  gap: 0.5rem;
 }
 
 .card {
@@ -94,15 +94,37 @@ th, td {
 }
 
 @media (min-width: 40em) {
-  /* TODO */
+  nav ul {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 0.75rem 1.25rem;
+  }
 }
 
 @media (min-width: 60em) {
-  /* TODO */
+  .site-header, main, footer {
+    max-width: 64rem;
+  }
+
+  #projekty {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+  }
+
+  #projekty-nadpis {
+    grid-column: 1 / -1;
+  }
 }
 
 @media (min-width: 80em) {
-  /* TODO */
+  .site-header, main, footer {
+    max-width: 75rem;
+  }
+
+  #projekty {
+    grid-template-columns: repeat(3, 1fr);
+  }
 }
 
 @media (prefers-color-scheme: dark) {
