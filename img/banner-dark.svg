@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 200" width="100%" height="100%" role="presentation">
+  <style>
+    :root {
+      --bg-start: #0f172a;
+      --bg-end: #1e293b;
+      --grid: #334155;
+      --accent: #60a5fa;
+      --accent-soft: #1d4ed8;
+      --shape: #1e293b;
+      --stroke: #334155;
+      --text: #f0f0f0;
+    }
+
+    .bg { fill: url(#grad); }
+    .dot { fill: var(--grid); }
+    .card { fill: var(--shape); stroke: var(--stroke); stroke-width: 1.5; }
+    .accent { fill: var(--accent); }
+    .accent-soft { fill: var(--accent-soft); }
+    .line { stroke: var(--stroke); stroke-width: 2; stroke-linecap: round; }
+    .line-accent { stroke: var(--accent); stroke-width: 2.5; stroke-linecap: round; }
+    .text { font: 0.5rem sans-serif; fill: var(--text); }
+  </style>
+
+  <defs>
+    <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color: var(--bg-start)" />
+      <stop offset="100%" style="stop-color: var(--bg-end)" />
+    </linearGradient>
+
+    <pattern id="dots" x="0" y="0" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle class="dot" cx="2" cy="2" r="1.5" opacity="0.6" />
+    </pattern>
+  </defs>
+
+  <rect class="bg" width="800" height="200" rx="12" />
+  <rect width="800" height="200" rx="12" fill="url(#dots)" />
+
+  <circle class="accent-soft" cx="710" cy="40" r="70" opacity="0.25" />
+  <circle class="accent" cx="650" cy="170" r="45" opacity="0.15" />
+
+  <rect class="card" x="48" y="36" width="240" height="128" rx="8" />
+  <circle class="accent" cx="68" cy="54" r="4" />
+  <circle class="accent-soft" cx="82" cy="54" r="4" />
+  <circle class="dot" cx="96" cy="54" r="4" />
+
+  <line class="line-accent" x1="68" y1="82" x2="140" y2="82" />
+  <line class="line" x1="152" y1="82" x2="210" y2="82" />
+  <line class="line" x1="84" y1="104" x2="245" y2="104" />
+  <line class="line" x1="84" y1="126" x2="190" y2="126" />
+  <line class="line-accent" x1="68" y1="144" x2="115" y2="144" />
+
+  <line class="line" x1="560" y1="100" x2="640" y2="65" />
+  <line class="line" x1="640" y1="65" x2="720" y2="115" />
+  <line class="line" x1="560" y1="100" x2="630" y2="140" />
+  <circle class="accent" cx="560" cy="100" r="6" />
+  <circle class="accent-soft" cx="640" cy="65" r="8" />
+  <circle class="accent" cx="720" cy="115" r="5" />
+  <circle class="card" cx="630" cy="140" r="6" />
+
+  <text class="text" x="15" y="185" font-size="1rem">Banner made by AI</text>
+</svg>
