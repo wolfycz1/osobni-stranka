@@ -1,4 +1,5 @@
 :root {
+  color-scheme: light dark;
   --bg: #ffffff;
   --surface: #f4f6f8;
   --text: #111827;
@@ -129,7 +130,12 @@ th, td {
 
 @media (prefers-color-scheme: dark) {
   :root {
-    /* TODO */
+    --bg: #111827;
+    --surface: #1f2937;
+    --text: #f9fafb;
+    --accent: #60a5fa;
+    --border: #9ca3af;
+    --skip-text: #111827;
   }
 }
 
