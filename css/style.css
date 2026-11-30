@@ -23,7 +23,7 @@ body {
 }
 
 a {
-  color: var(--accent)
+  color: var(--accent);
 }
 
 :focus-visible {
